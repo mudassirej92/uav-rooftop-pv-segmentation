@@ -1,0 +1,4 @@
+Model,Params_M,Size_MB,Latency_ms,Mask_Precision,Mask_Recall,Mask_mAP50,Mask_mAP50_95,Mean_IoU,Mean_Dice,Mean_Pixel_Acc,Mean_Boundary_IoU,Mean_Area_Error_%
+YOLOv8n-seg,3.39,6.72,24.21,0.9804,1.0,1.0,0.9788,0.972,0.9858,0.9891,0.8758,0.78
+YOLO11n-seg,2.86,5.77,20.4,1.0,0.9977,1.0,0.9802,0.9671,0.9827,0.9858,0.8759,1.43
+YOLO26n-seg,3.08,6.31,23.59,0.9715,1.0,0.9997,0.9737,0.9744,0.987,0.9903,0.8857,0.58

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dataset/
+dataset_mission_split/
+outputs/
+runs/
+*.pt
+*.onnx
+*.cache
+.DS_Store
+.ipynb_checkpoints/

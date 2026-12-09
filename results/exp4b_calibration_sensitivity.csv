@@ -1,0 +1,35 @@
+Case,Source,Perturbation,Area_m2,Delta_from_Nominal_%,Err_vs_GMaps_%
+40 m (Image Stitching),Ref Length L (%),-3.0%,976.56,-5.91,1.32
+40 m (Image Stitching),Ref Length L (%),-2.0%,996.8,-3.96,0.72
+40 m (Image Stitching),Ref Length L (%),-1.0%,1017.24,-1.99,2.79
+40 m (Image Stitching),Ref Length L (%),+0.0%,1037.9,0.0,4.88
+40 m (Image Stitching),Ref Length L (%),+1.0%,1058.76,2.01,6.99
+40 m (Image Stitching),Ref Length L (%),+2.0%,1079.83,4.04,9.11
+40 m (Image Stitching),Ref Length L (%),+3.0%,1101.1,6.09,11.26
+40 m (Image Stitching),Mask Width Wp (px),-20 px,1083.71,4.41,9.51
+40 m (Image Stitching),Mask Width Wp (px),-10 px,1060.43,2.17,7.15
+40 m (Image Stitching),Mask Width Wp (px),-5 px,1049.07,1.08,6.01
+40 m (Image Stitching),Mask Width Wp (px),+5 px,1026.9,-1.06,3.77
+40 m (Image Stitching),Mask Width Wp (px),+10 px,1016.07,-2.1,2.67
+40 m (Image Stitching),Mask Width Wp (px),+20 px,994.92,-4.14,0.53
+40 m (Image Stitching),Off-Nadir Tilt (deg),2 deg,1037.26,-0.06,4.81
+40 m (Image Stitching),Off-Nadir Tilt (deg),5 deg,1033.95,-0.38,4.48
+40 m (Image Stitching),Off-Nadir Tilt (deg),8 deg,1027.8,-0.97,3.86
+40 m (Image Stitching),Off-Nadir Tilt (deg),10 deg,1022.13,-1.52,3.28
+45 m (Single Image),Ref Length L (%),-3.0%,917.56,-5.91,7.28
+45 m (Single Image),Ref Length L (%),-2.0%,936.57,-3.96,5.36
+45 m (Single Image),Ref Length L (%),-1.0%,955.78,-1.99,3.42
+45 m (Single Image),Ref Length L (%),+0.0%,975.19,0.0,1.46
+45 m (Single Image),Ref Length L (%),+1.0%,994.79,2.01,0.52
+45 m (Single Image),Ref Length L (%),+2.0%,1014.59,4.04,2.52
+45 m (Single Image),Ref Length L (%),+3.0%,1034.58,6.09,4.54
+45 m (Single Image),Mask Width Wp (px),-20 px,988.34,1.35,0.13
+45 m (Single Image),Mask Width Wp (px),-10 px,981.73,0.67,0.8
+45 m (Single Image),Mask Width Wp (px),-5 px,978.45,0.33,1.13
+45 m (Single Image),Mask Width Wp (px),+5 px,971.94,-0.33,1.79
+45 m (Single Image),Mask Width Wp (px),+10 px,968.71,-0.66,2.11
+45 m (Single Image),Mask Width Wp (px),+20 px,962.3,-1.32,2.76
+45 m (Single Image),Off-Nadir Tilt (deg),2 deg,974.6,-0.06,1.52
+45 m (Single Image),Off-Nadir Tilt (deg),5 deg,971.48,-0.38,1.83
+45 m (Single Image),Off-Nadir Tilt (deg),8 deg,965.7,-0.97,2.42
+45 m (Single Image),Off-Nadir Tilt (deg),10 deg,960.37,-1.52,2.96

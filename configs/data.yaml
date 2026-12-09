@@ -1,0 +1,10 @@
+# YOLO Segmentation Dataset Configuration (V7@UTP Multi-Altitude Rooftop Dataset)
+# Update `path` to point to your local dataset directory.
+path: ./dataset
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: solarpanel  # Class 0 corresponds to segmented rooftop surface polygons

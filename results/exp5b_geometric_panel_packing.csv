@@ -1,0 +1,13 @@
+Setback_m,Row_Gap_m,Orientation,Packed_Panels,Effective_Usability_%,PV_Capacity_kW
+0.5,0.05,landscape,396,80.0,192.06
+0.5,0.05,portrait,378,76.3,183.33
+0.5,0.3,landscape,324,65.4,157.14
+0.5,0.3,portrait,324,65.4,157.14
+0.5,0.6,landscape,288,58.1,139.68
+0.5,0.6,portrait,324,65.4,157.14
+1.0,0.05,landscape,350,70.7,169.75
+1.0,0.05,portrait,371,74.9,179.94
+1.0,0.3,landscape,315,63.6,152.78
+1.0,0.3,portrait,318,64.2,154.23
+1.0,0.6,landscape,245,49.5,118.83
+1.0,0.6,portrait,265,53.5,128.53

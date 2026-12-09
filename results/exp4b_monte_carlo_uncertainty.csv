@@ -1,0 +1,3 @@
+Case,Nominal_Area_m2,MC_Mean_m2,MC_Std_m2,CI_95%_Low_m2,CI_95%_High_m2,Prob_Error_Under_5%
+40 m (Image Stitching),1037.9,1036.97,75.92,890.29,1187.34,41.7
+45 m (Single Image),975.19,973.22,69.91,837.34,1114.0,50.3
