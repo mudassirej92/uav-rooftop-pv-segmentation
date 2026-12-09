@@ -1,8 +1,6 @@
 # Automated Rooftop Area and PV Capacity Estimation from Unmanned Aerial Imagery Using Deep-Learning Segmentation
 
-Official reproducible codebase accompanying the MDPI *Algorithms* manuscript:
-
-> **Muhammad Shah Fudhail, Kishore Bingi\*, B Rajanarayan Prusty\*, Rosdiazli Ibrahim, Sugandha Singh, and Muhammad Mudassir Ejaz**, *"Automated Rooftop Area and PV Capacity Estimation from Unmanned Aerial Imagery Using Deep-Learning Segmentation"*, *Algorithms* (MDPI), 2026.
+Reproducible codebase for UAV-based rooftop instance segmentation, spatial calibration, uncertainty analysis, and preliminary photovoltaic (PV) capacity estimation.
 
 ---
 
